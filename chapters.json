@@ -218,7 +218,298 @@
   },
   {
     "id": "chapter-02",
-    "title": "Chapter 02",
-    "pages": []
+    "title": "Chapter 02 \u2014 A Growing Bond (Part 1)",
+    "pages": [
+      {
+        "src": "chapter-02-part-1-001.webp",
+        "width": 1200,
+        "height": 2133
+      },
+      {
+        "src": "chapter-02-part-1-002.webp",
+        "width": 1200,
+        "height": 2180
+      },
+      {
+        "src": "chapter-02-part-1-003.webp",
+        "width": 1200,
+        "height": 1852
+      },
+      {
+        "src": "chapter-02-part-1-004.webp",
+        "width": 1200,
+        "height": 1723
+      },
+      {
+        "src": "chapter-02-part-1-005.webp",
+        "width": 1200,
+        "height": 1430
+      },
+      {
+        "src": "chapter-02-part-1-006.webp",
+        "width": 1200,
+        "height": 1758
+      },
+      {
+        "src": "chapter-02-part-1-007.webp",
+        "width": 1200,
+        "height": 1782
+      },
+      {
+        "src": "chapter-02-part-1-008.webp",
+        "width": 1200,
+        "height": 926
+      },
+      {
+        "src": "chapter-02-part-1-009.webp",
+        "width": 1200,
+        "height": 1641
+      },
+      {
+        "src": "chapter-02-part-1-010.webp",
+        "width": 1200,
+        "height": 786
+      },
+      {
+        "src": "chapter-02-part-1-011.webp",
+        "width": 1200,
+        "height": 2295
+      },
+      {
+        "src": "chapter-02-part-1-012.webp",
+        "width": 1200,
+        "height": 1365
+      },
+      {
+        "src": "chapter-02-part-1-013.webp",
+        "width": 1200,
+        "height": 1530
+      },
+      {
+        "src": "chapter-02-part-1-014.webp",
+        "width": 1200,
+        "height": 975
+      },
+      {
+        "src": "chapter-02-part-1-015.webp",
+        "width": 1200,
+        "height": 548
+      },
+      {
+        "src": "chapter-02-part-1-016.webp",
+        "width": 1200,
+        "height": 1620
+      },
+      {
+        "src": "chapter-02-part-1-017.webp",
+        "width": 1200,
+        "height": 465
+      },
+      {
+        "src": "chapter-02-part-1-018.webp",
+        "width": 1200,
+        "height": 615
+      },
+      {
+        "src": "chapter-02-part-1-019.webp",
+        "width": 1200,
+        "height": 1500
+      },
+      {
+        "src": "chapter-02-part-1-020.webp",
+        "width": 1200,
+        "height": 1650
+      },
+      {
+        "src": "chapter-02-part-1-021.webp",
+        "width": 1200,
+        "height": 368
+      },
+      {
+        "src": "chapter-02-part-1-022.webp",
+        "width": 1200,
+        "height": 1215
+      },
+      {
+        "src": "chapter-02-part-1-023.webp",
+        "width": 1200,
+        "height": 975
+      },
+      {
+        "src": "chapter-02-part-1-024.webp",
+        "width": 1200,
+        "height": 1140
+      },
+      {
+        "src": "chapter-02-part-1-025.webp",
+        "width": 1200,
+        "height": 1305
+      },
+      {
+        "src": "chapter-02-part-1-026.webp",
+        "width": 1200,
+        "height": 1155
+      },
+      {
+        "src": "chapter-02-part-1-027.webp",
+        "width": 1200,
+        "height": 1503
+      },
+      {
+        "src": "chapter-02-part-1-028.webp",
+        "width": 1200,
+        "height": 1654
+      },
+      {
+        "src": "chapter-02-part-1-029.webp",
+        "width": 1200,
+        "height": 1253
+      },
+      {
+        "src": "chapter-02-part-1-030.webp",
+        "width": 1200,
+        "height": 1455
+      },
+      {
+        "src": "chapter-02-part-1-031.webp",
+        "width": 1200,
+        "height": 1402
+      },
+      {
+        "src": "chapter-02-part-1-032.webp",
+        "width": 1200,
+        "height": 1674
+      },
+      {
+        "src": "chapter-02-part-1-033.webp",
+        "width": 1200,
+        "height": 1486
+      },
+      {
+        "src": "chapter-02-part-1-034.webp",
+        "width": 1200,
+        "height": 1897
+      },
+      {
+        "src": "chapter-02-part-1-035.webp",
+        "width": 1200,
+        "height": 2307
+      },
+      {
+        "src": "chapter-02-part-1-036.webp",
+        "width": 1200,
+        "height": 1167
+      },
+      {
+        "src": "chapter-02-part-1-037.webp",
+        "width": 1200,
+        "height": 1986
+      },
+      {
+        "src": "chapter-02-part-1-038.webp",
+        "width": 1200,
+        "height": 1751
+      },
+      {
+        "src": "chapter-02-part-1-039.webp",
+        "width": 1200,
+        "height": 1551
+      },
+      {
+        "src": "chapter-02-part-1-040.webp",
+        "width": 1200,
+        "height": 2070
+      },
+      {
+        "src": "chapter-02-part-1-041.webp",
+        "width": 1200,
+        "height": 2088
+      },
+      {
+        "src": "chapter-02-part-1-042.webp",
+        "width": 1200,
+        "height": 1880
+      },
+      {
+        "src": "chapter-02-part-1-043.webp",
+        "width": 1200,
+        "height": 2406
+      },
+      {
+        "src": "chapter-02-part-1-044.webp",
+        "width": 1200,
+        "height": 2370
+      },
+      {
+        "src": "chapter-02-part-1-045.webp",
+        "width": 1200,
+        "height": 2037
+      },
+      {
+        "src": "chapter-02-part-1-046.webp",
+        "width": 1200,
+        "height": 1527
+      },
+      {
+        "src": "chapter-02-part-1-047.webp",
+        "width": 1200,
+        "height": 1911
+      },
+      {
+        "src": "chapter-02-part-1-048.webp",
+        "width": 1200,
+        "height": 2921
+      },
+      {
+        "src": "chapter-02-part-1-049.webp",
+        "width": 1200,
+        "height": 2399
+      },
+      {
+        "src": "chapter-02-part-1-050.webp",
+        "width": 1200,
+        "height": 2415
+      },
+      {
+        "src": "chapter-02-part-1-051.webp",
+        "width": 1200,
+        "height": 840
+      },
+      {
+        "src": "chapter-02-part-1-052.webp",
+        "width": 1200,
+        "height": 2258
+      },
+      {
+        "src": "chapter-02-part-1-053.webp",
+        "width": 1200,
+        "height": 2964
+      },
+      {
+        "src": "chapter-02-part-1-054.webp",
+        "width": 1200,
+        "height": 3596
+      },
+      {
+        "src": "chapter-02-part-1-055.webp",
+        "width": 1200,
+        "height": 2327
+      },
+      {
+        "src": "chapter-02-part-1-056.webp",
+        "width": 1200,
+        "height": 3131
+      },
+      {
+        "src": "chapter-02-part-1-057.webp",
+        "width": 1200,
+        "height": 2370
+      },
+      {
+        "src": "chapter-02-part-1-058.webp",
+        "width": 1200,
+        "height": 1718
+      }
+    ]
   }
 ]
