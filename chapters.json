@@ -1,13 +1,220 @@
 [
   {
     "id": "prologue",
-    "title": "Prologue",
-    "pages": []
+    "title": "Prologue \u2014 A Life Interrupted",
+    "pages": [
+      {
+        "src": "prologue-001.webp",
+        "width": 1200,
+        "height": 3458
+      },
+      {
+        "src": "prologue-002.webp",
+        "width": 1200,
+        "height": 2872
+      },
+      {
+        "src": "prologue-003.webp",
+        "width": 1200,
+        "height": 2641
+      },
+      {
+        "src": "prologue-004.webp",
+        "width": 1200,
+        "height": 2063
+      },
+      {
+        "src": "prologue-005.webp",
+        "width": 1200,
+        "height": 1446
+      },
+      {
+        "src": "prologue-006.webp",
+        "width": 1200,
+        "height": 1688
+      },
+      {
+        "src": "prologue-007.webp",
+        "width": 1200,
+        "height": 1938
+      },
+      {
+        "src": "prologue-008.webp",
+        "width": 1200,
+        "height": 3125
+      },
+      {
+        "src": "prologue-009.webp",
+        "width": 1200,
+        "height": 2391
+      },
+      {
+        "src": "prologue-010.webp",
+        "width": 1200,
+        "height": 2188
+      },
+      {
+        "src": "prologue-011.webp",
+        "width": 1200,
+        "height": 2391
+      },
+      {
+        "src": "prologue-012.webp",
+        "width": 1200,
+        "height": 2875
+      }
+    ]
   },
   {
     "id": "chapter-01",
-    "title": "Chapter 01",
-    "pages": []
+    "title": "Chapter 01 \u2014 A Second Beginning",
+    "pages": [
+      {
+        "src": "chapter-01-001.webp",
+        "width": 1200,
+        "height": 1235
+      },
+      {
+        "src": "chapter-01-002.webp",
+        "width": 1200,
+        "height": 2657
+      },
+      {
+        "src": "chapter-01-003.webp",
+        "width": 1200,
+        "height": 2797
+      },
+      {
+        "src": "chapter-01-004.webp",
+        "width": 1200,
+        "height": 2282
+      },
+      {
+        "src": "chapter-01-005.webp",
+        "width": 1200,
+        "height": 1760
+      },
+      {
+        "src": "chapter-01-006.webp",
+        "width": 1200,
+        "height": 2829
+      },
+      {
+        "src": "chapter-01-007.webp",
+        "width": 1200,
+        "height": 1939
+      },
+      {
+        "src": "chapter-01-008.webp",
+        "width": 1200,
+        "height": 1722
+      },
+      {
+        "src": "chapter-01-009.webp",
+        "width": 1200,
+        "height": 1780
+      },
+      {
+        "src": "chapter-01-010.webp",
+        "width": 1200,
+        "height": 1221
+      },
+      {
+        "src": "chapter-01-011.webp",
+        "width": 1200,
+        "height": 2250
+      },
+      {
+        "src": "chapter-01-012.webp",
+        "width": 1200,
+        "height": 2995
+      },
+      {
+        "src": "chapter-01-013.webp",
+        "width": 1200,
+        "height": 1127
+      },
+      {
+        "src": "chapter-01-014.webp",
+        "width": 1200,
+        "height": 2107
+      },
+      {
+        "src": "chapter-01-015.webp",
+        "width": 1200,
+        "height": 1470
+      },
+      {
+        "src": "chapter-01-016.webp",
+        "width": 1200,
+        "height": 1686
+      },
+      {
+        "src": "chapter-01-017.webp",
+        "width": 1200,
+        "height": 1602
+      },
+      {
+        "src": "chapter-01-018.webp",
+        "width": 1200,
+        "height": 1984
+      },
+      {
+        "src": "chapter-01-019.webp",
+        "width": 1200,
+        "height": 2365
+      },
+      {
+        "src": "chapter-01-020.webp",
+        "width": 1200,
+        "height": 2486
+      },
+      {
+        "src": "chapter-01-021.webp",
+        "width": 1200,
+        "height": 2875
+      },
+      {
+        "src": "chapter-01-022.webp",
+        "width": 1200,
+        "height": 1288
+      },
+      {
+        "src": "chapter-01-023.webp",
+        "width": 1200,
+        "height": 2182
+      },
+      {
+        "src": "chapter-01-024.webp",
+        "width": 1200,
+        "height": 1383
+      },
+      {
+        "src": "chapter-01-025.webp",
+        "width": 1200,
+        "height": 1688
+      },
+      {
+        "src": "chapter-01-026.webp",
+        "width": 1200,
+        "height": 1016
+      },
+      {
+        "src": "chapter-01-027.webp",
+        "width": 1200,
+        "height": 2313
+      },
+      {
+        "src": "chapter-01-028.webp",
+        "width": 1200,
+        "height": 1850
+      },
+      {
+        "src": "chapter-01-029.webp",
+        "width": 1200,
+        "height": 899
+      }
+    ]
   },
   {
     "id": "chapter-02",
