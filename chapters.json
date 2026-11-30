@@ -1,7 +1,7 @@
 [
   {
     "id": "prologue",
-    "title": "Prologue \u2014 A Life Interrupted",
+    "title": "Prologue — A Life Interrupted",
     "pages": [
       {
         "src": "prologue-001.webp",
@@ -67,7 +67,7 @@
   },
   {
     "id": "chapter-01",
-    "title": "Chapter 01 \u2014 A Second Beginning",
+    "title": "Chapter 01 — A Second Beginning",
     "pages": [
       {
         "src": "chapter-01-001.webp",
@@ -218,7 +218,7 @@
   },
   {
     "id": "chapter-02",
-    "title": "Chapter 02 \u2014 A Growing Bond (Part 1)",
+    "title": "Chapter 02 — A Growing Bond",
     "pages": [
       {
         "src": "chapter-02-part-1-001.webp",
@@ -509,6 +509,86 @@
         "src": "chapter-02-part-1-058.webp",
         "width": 1200,
         "height": 1718
+      },
+      {
+        "src": "chapter-02-part-1-059.webp",
+        "width": 1200,
+        "height": 2705
+      },
+      {
+        "src": "chapter-02-part-1-060.webp",
+        "width": 1200,
+        "height": 2396
+      },
+      {
+        "src": "chapter-02-part-1-061.webp",
+        "width": 1200,
+        "height": 1280
+      },
+      {
+        "src": "chapter-02-part-1-062.webp",
+        "width": 1200,
+        "height": 2109
+      },
+      {
+        "src": "chapter-02-part-1-063.webp",
+        "width": 1200,
+        "height": 3126
+      },
+      {
+        "src": "chapter-02-part-1-064.webp",
+        "width": 1200,
+        "height": 1150
+      },
+      {
+        "src": "chapter-02-part-1-065.webp",
+        "width": 1200,
+        "height": 1920
+      },
+      {
+        "src": "chapter-02-part-1-066.webp",
+        "width": 1200,
+        "height": 1920
+      },
+      {
+        "src": "chapter-02-part-1-067.webp",
+        "width": 1200,
+        "height": 1920
+      },
+      {
+        "src": "chapter-02-part-1-068.webp",
+        "width": 1200,
+        "height": 1920
+      },
+      {
+        "src": "chapter-02-part-1-069.webp",
+        "width": 1200,
+        "height": 1920
+      },
+      {
+        "src": "chapter-02-part-1-070.webp",
+        "width": 1200,
+        "height": 1626
+      },
+      {
+        "src": "chapter-02-part-1-071.webp",
+        "width": 1200,
+        "height": 1832
+      },
+      {
+        "src": "chapter-02-part-1-072.webp",
+        "width": 1200,
+        "height": 1920
+      },
+      {
+        "src": "chapter-02-part-1-073.webp",
+        "width": 1200,
+        "height": 1998
+      },
+      {
+        "src": "chapter-02-part-1-074.webp",
+        "width": 1200,
+        "height": 2046
       }
     ]
   }
