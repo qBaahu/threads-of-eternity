@@ -591,5 +591,286 @@
         "height": 2046
       }
     ]
+  },
+  {
+    "id": "chapter-03",
+    "title": "Chapter 03 — The Day Everything Changed",
+    "pages": [
+      {
+        "src": "chapter-03-001.webp",
+        "width": 1200,
+        "height": 2867
+      },
+      {
+        "src": "chapter-03-002.webp",
+        "width": 1200,
+        "height": 2867
+      },
+      {
+        "src": "chapter-03-003.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-004.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-005.webp",
+        "width": 1200,
+        "height": 2267
+      },
+      {
+        "src": "chapter-03-006.webp",
+        "width": 1200,
+        "height": 2267
+      },
+      {
+        "src": "chapter-03-007.webp",
+        "width": 1200,
+        "height": 2267
+      },
+      {
+        "src": "chapter-03-008.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-009.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-010.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-011.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-012.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-013.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-014.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-015.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-016.webp",
+        "width": 1200,
+        "height": 2340
+      },
+      {
+        "src": "chapter-03-017.webp",
+        "width": 1200,
+        "height": 2267
+      },
+      {
+        "src": "chapter-03-018.webp",
+        "width": 1200,
+        "height": 3934
+      },
+      {
+        "src": "chapter-03-019.webp",
+        "width": 1200,
+        "height": 3934
+      },
+      {
+        "src": "chapter-03-020.webp",
+        "width": 1200,
+        "height": 3934
+      },
+      {
+        "src": "chapter-03-021.webp",
+        "width": 1200,
+        "height": 3934
+      },
+      {
+        "src": "chapter-03-022.webp",
+        "width": 1200,
+        "height": 3934
+      },
+      {
+        "src": "chapter-03-023.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-024.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-025.webp",
+        "width": 1200,
+        "height": 3334
+      },
+      {
+        "src": "chapter-03-026.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-027.webp",
+        "width": 1200,
+        "height": 3334
+      },
+      {
+        "src": "chapter-03-028.webp",
+        "width": 1200,
+        "height": 3334
+      },
+      {
+        "src": "chapter-03-029.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-030.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-031.webp",
+        "width": 1200,
+        "height": 4266
+      },
+      {
+        "src": "chapter-03-032.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-033.webp",
+        "width": 1200,
+        "height": 4265
+      },
+      {
+        "src": "chapter-03-034.webp",
+        "width": 1200,
+        "height": 2809
+      },
+      {
+        "src": "chapter-03-035.webp",
+        "width": 1200,
+        "height": 2810
+      },
+      {
+        "src": "chapter-03-036.webp",
+        "width": 1200,
+        "height": 3934
+      },
+      {
+        "src": "chapter-03-037.webp",
+        "width": 1200,
+        "height": 3934
+      },
+      {
+        "src": "chapter-03-038.webp",
+        "width": 1200,
+        "height": 3934
+      },
+      {
+        "src": "chapter-03-039.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-040.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-041.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-042.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-043.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-044.webp",
+        "width": 1200,
+        "height": 2934
+      },
+      {
+        "src": "chapter-03-045.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-046.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-047.webp",
+        "width": 1200,
+        "height": 2417
+      },
+      {
+        "src": "chapter-03-048.webp",
+        "width": 1200,
+        "height": 1515
+      },
+      {
+        "src": "chapter-03-049.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-050.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-051.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-052.webp",
+        "width": 1200,
+        "height": 3447
+      },
+      {
+        "src": "chapter-03-053.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-054.webp",
+        "width": 1200,
+        "height": 2380
+      },
+      {
+        "src": "chapter-03-055.webp",
+        "width": 1200,
+        "height": 2380
+      }
+    ]
   }
 ]
