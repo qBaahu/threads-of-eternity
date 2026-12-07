@@ -888,5 +888,21 @@
       "TOE_CH04_2_Final_Polish_v05.html"
     ],
     "panelCount": 25
+  },
+  {
+    "id": "chapter-05",
+    "title": "Chapter 5 — A New Beginning",
+    "assemblies": [
+      "TOE_CH05_A_New_Beginning_v05_Part_01.html",
+      "TOE_CH05_A_New_Beginning_v05_Part_02.html",
+      "TOE_CH05_A_New_Beginning_v05_Part_03.html"
+    ],
+    "panelCount": 74,
+    "assemblyFormat": "painted-v05",
+    "assemblyHashes": [
+      "4cd29daebe8697ecadc4fb6d4ca1bbf43f2fc9871d0e6c3f0ad418e15b277544",
+      "c3a8ad802dfd40a72d352fcdac1543dc8489b1b02c80b4f49fb087e03a042934",
+      "7072dbcee28cfb9bd825729ef1de4654d6bd2578e88fb9c37e61d5def9d713ba"
+    ]
   }
 ]
